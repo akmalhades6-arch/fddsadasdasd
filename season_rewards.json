@@ -1,0 +1,9 @@
+{
+    "rewards":[
+        {"day":1,"item_name":"Armor","item_type":"item","reward_value":1,"icon":"🎽","description":"Basic Armor"},
+        {"day":2,"item_name":"Shield","item_type":"item","reward_value":1,"icon":"🛡️","description":"Basic Shield"},
+        {"day":3,"item_name":"Cash","item_type":"cash","reward_value":100,"icon":"💰","description":"100 Cash"}
+    ],
+    "name":"Season 1",
+    "end_date":"2025-09-30"
+}

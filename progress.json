@@ -1,0 +1,16 @@
+{
+    "64": {
+        "claimed_days": [
+            1
+        ],
+        "last_claim_date": "2025-08-30"
+    },
+    "2": {
+        "claimed_days": [
+            1
+        ],
+        "last_claim_date": "2025-08-30",
+        "progress_points": 5,
+        "season_reward_claimed": false
+    }
+}
